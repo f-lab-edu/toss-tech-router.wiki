@@ -1,7 +1,8 @@
 <br />
 <div align="center">
-  <img src="https://i.imgur.com/cdzrwrt.png" width="300" />
+  <img src="https://i.imgur.com/cdzrwrt.png" width="500" />
 </div>
+<br />
 <br />
 
 # 🧑🏻‍💻 토스 테크 라우터 (SPA)
